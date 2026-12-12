@@ -25,13 +25,4 @@ I'm a **Student & Developer** — passionate about building cool things on the w
 
 ### 🚀 Currently Working On
 
-![Status](https://img.shields.io/badge/currently-building%20a%20personal%20project-blue?style=flat-square)
-![Coding](https://img.shields.io/badge/coding-nothing%20rn-blueviolet?style=flat-square&logo=visualstudiocode)
-
----
-
-### 🎵 Now Playing
-
-[![Spotify](https://novatorem.vercel.app/api/spotify?background_color=0d1117&border_color=ffffff)](https://open.spotify.com/user/YOUR_SPOTIFY_USERNAME)
----
 ---
